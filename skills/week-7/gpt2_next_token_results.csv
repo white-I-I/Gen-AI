@@ -1,0 +1,43 @@
+﻿Prompt,Temperature,Rank,Token ID,Candidate Token,Raw Logit,Scaled Logit,Probability (%)
+hi,1.0,1,11,"','",-28.0082,-28.0082,4.93
+hi,1.0,2,13,'.',-28.1592,-28.1592,4.24
+hi,1.0,3,12,'-',-28.778,-28.778,2.28
+hi,1.0,4,290,' and',-28.8634,-28.8634,2.1
+hi,1.0,5,198,'\n',-28.9799,-28.9799,1.87
+hi,1.0,6,286,' of',-29.4982,-29.4982,1.11
+hi,1.0,7,338,"""'s""",-29.5299,-29.5299,1.08
+hi,1.0,8,318,' is',-29.551,-29.551,1.05
+hi,1.0,9,284,' to',-29.6566,-29.6566,0.95
+hi,1.0,10,287,' in',-29.6982,-29.6982,0.91
+hi,1.0,1,11,"','",-28.0082,-28.0082,4.93
+hi,1.0,2,13,'.',-28.1592,-28.1592,4.24
+hi,1.0,3,12,'-',-28.778,-28.778,2.28
+hi,1.0,4,290,' and',-28.8634,-28.8634,2.1
+hi,1.0,5,198,'\n',-28.9799,-28.9799,1.87
+hi,1.0,6,286,' of',-29.4982,-29.4982,1.11
+hi what are youing,2.0,1,477,' all',-96.0141,-48.0071,0.53
+hi what are youing,2.0,2,510,' up',-97.1628,-48.5814,0.3
+hi what are youing,2.0,3,546,' about',-97.2997,-48.6499,0.28
+hi what are youing,2.0,4,11,"','",-97.3282,-48.6641,0.27
+hi what are youing,2.0,5,30,'?',-97.4,-48.7,0.26
+hi what are youing,2.0,6,523,' so',-97.732,-48.866,0.22
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,1,532,' -',-70.5585,-35.2793,0.88
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,2,26,';',-71.1296,-35.5648,0.66
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,3,198,'\n',-71.5129,-35.7565,0.55
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,4,1377,' --',-71.5628,-35.7814,0.53
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,5,2162,' ;',-71.8499,-35.9249,0.46
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,6,366,"' ""'",-72.4442,-36.2221,0.34
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,7,1391,' {',-73.0241,-36.512,0.26
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,8,1875,' >',-73.1445,-36.5722,0.24
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,9,3373,' //',-73.3759,-36.688,0.22
+"cd ""c:\College_Projects\Coursework\gen AI\week-8""; python week-8.py",2.0,10,352,' 1',-73.4049,-36.7025,0.21
+enter,1.0,1,13,'.',-25.4259,-25.4259,5.43
+enter,1.0,2,11,"','",-25.4635,-25.4635,5.23
+enter,1.0,3,198,'\n',-25.9157,-25.9157,3.33
+enter,1.0,4,262,' the',-25.9899,-25.9899,3.09
+enter,1.0,5,290,' and',-26.1275,-26.1275,2.69
+enter,1.0,6,286,' of',-26.1667,-26.1667,2.59
+enter,1.0,7,284,' to',-26.3632,-26.3632,2.13
+enter,1.0,8,12,'-',-26.4819,-26.4819,1.89
+enter,1.0,9,287,' in',-26.5106,-26.5106,1.84
+enter,1.0,10,257,' a',-26.9004,-26.9004,1.24
