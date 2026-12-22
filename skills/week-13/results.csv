@@ -1,0 +1,16 @@
+query,answer,type,TF-IDF_top1,TF-IDF_top3,TF-IDF_top1_ok,TF-IDF_top3_ok,TF-IDF_top1_score,BM25_top1,BM25_top3,BM25_top1_ok,BM25_top3_ok,BM25_top1_score,Dense_top1,Dense_top3,Dense_top1_ok,Dense_top3_ok,Dense_top1_score
+what is LIFO,stacks,keyword,stacks,stacks|heaps|complexity,True,True,0.2096,stacks,stacks|heaps|complexity,True,True,2.8013,stacks,stacks|queues|heaps,True,True,0.2954
+how to handle collision in hash table,hashing,keyword,hashing,hashing|linked-lists|complexity,True,True,0.3737,hashing,hashing|complexity|linked-lists,True,True,8.3612,hashing,hashing|stacks|linked-lists,True,True,0.7769
+heapify priority queue,heaps,keyword,heaps,heaps|shortest-paths|queues,True,True,0.1683,heaps,heaps|shortest-paths|queues,True,True,3.9388,queues,queues|stacks|heaps,False,True,0.594
+Dijkstra negative edge weights,shortest-paths,keyword,shortest-paths,shortest-paths,True,True,0.6503,shortest-paths,shortest-paths,True,True,13.4952,shortest-paths,shortest-paths|stacks|dynamic-programming,True,True,0.4507
+inorder traversal of binary search tree,bst,keyword,bst,bst|binary-search|graphs,True,True,0.3995,bst,bst|binary-search|heaps,True,True,8.9124,bst,bst|graphs|binary-search,True,True,0.7757
+last in first out,stacks,paraphrase,graphs,graphs|stacks|arrays,False,True,0.2327,stacks,stacks|graphs|arrays,True,True,4.1729,quick-sort,quick-sort|shortest-paths|stacks,False,True,0.2609
+why is my recursive fibonacci so slow,recursion,paraphrase,recursion,recursion|heaps|binary-search,True,True,0.3513,recursion,recursion|heaps|quick-sort,True,True,6.2439,recursion,recursion|quick-sort|queues,True,True,0.6927
+which sorting method is slow when the input is already ordered,quick-sort,paraphrase,quick-sort,quick-sort|arrays|heaps,True,True,0.193,quick-sort,quick-sort|arrays|hashing,True,True,5.1117,quick-sort,quick-sort|binary-search|merge-sort,True,True,0.7092
+how to explore a network level by level,graphs,paraphrase,graphs,graphs|hashing|linked-lists,True,True,0.3109,graphs,graphs|hashing|complexity,True,True,8.6837,graphs,graphs|shortest-paths|linked-lists,True,True,0.3906
+fastest way to look up an item by its position,arrays,paraphrase,hashing,hashing|dynamic-programming|linked-lists,False,False,0.1964,dynamic-programming,dynamic-programming|hashing|heaps,False,False,3.8005,bst,bst|binary-search|shortest-paths,False,False,0.4312
+why can binary search overflow,binary-search,keyword,binary-search,binary-search|bst|heaps,True,True,0.2528,binary-search,binary-search|bst|stacks,True,True,4.4914,binary-search,binary-search|bst|heaps,True,True,0.691
+స్టాక్ అంటే ఏమిటి,stacks,multilingual,(no match),(no match),False,False,0.0,(no match),(no match),False,False,0.0,heaps,heaps|complexity|stacks,False,True,0.2153
+क्यू में तत्व किस क्रम में निकलते हैं,queues,multilingual,(no match),(no match),False,False,0.0,(no match),(no match),False,False,0.0,queues,queues|stacks|quick-sort,True,True,0.5138
+బైనరీ సెర్చ్ ఎంత వేగంగా పనిచేస్తుంది,binary-search,multilingual,(no match),(no match),False,False,0.0,(no match),(no match),False,False,0.0,complexity,complexity|shortest-paths|graphs,False,False,0.1973
+hash table collision kya hota hai,hashing,multilingual,hashing,hashing|dynamic-programming,True,True,0.3772,hashing,hashing|dynamic-programming,True,True,7.0441,hashing,hashing|stacks|linked-lists,True,True,0.6125
